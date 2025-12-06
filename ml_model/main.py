@@ -11,7 +11,8 @@ def predict(input_data: dict):
     ccs, band = calculate_ccs_and_band(rep, inc)
     return {
         "repayment_score": rep,
-        "income_score": inc,
+        "income_proxy_score": inc,
         "ccs": ccs,
         "risk_band": band
     }
+
